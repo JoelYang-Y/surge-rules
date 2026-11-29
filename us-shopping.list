@@ -1,9 +1,8 @@
-# 美国购物网站
-# Surge RULE-SET；将策略写在主配置的 RULE-SET 行中。
-# IP-CIDR 为当前已确认地址，仅作辅助匹配；域名规则优先。
+# 美国主流电商、零售百货与生活服务规则集
+# 已剔除 amazonaws.com 与 shopify.com 等全球公共云/SaaS 域名，防止跨区误伤与跑流量
+# 格式：Surge RULE-SET（共 37 条精准确认域名规则，零公共 CDN 脏 IP 掺杂）
 
 DOMAIN-SUFFIX,amazon.com
-DOMAIN-SUFFIX,amazonaws.com
 DOMAIN-SUFFIX,autozone.com
 DOMAIN-SUFFIX,bestbuy.com
 DOMAIN-SUFFIX,bhphotovideo.com
@@ -33,7 +32,6 @@ DOMAIN-SUFFIX,sams.com
 DOMAIN-SUFFIX,samsclub.com
 DOMAIN-SUFFIX,sephora.com
 DOMAIN-SUFFIX,shop.app
-DOMAIN-SUFFIX,shopify.com
 DOMAIN-SUFFIX,staples.com
 DOMAIN-SUFFIX,target.com
 DOMAIN-SUFFIX,ulta.com
@@ -41,4 +39,3 @@ DOMAIN-SUFFIX,walgreens.com
 DOMAIN-SUFFIX,walmart.com
 DOMAIN-SUFFIX,walmartimages.com
 DOMAIN-SUFFIX,wayfair.com
-

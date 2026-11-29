@@ -1,24 +1,84 @@
-# 美国信用卡发行机构
-# Surge RULE-SET；将策略写在主配置的 RULE-SET 行中。
-# IP-CIDR 为当前 DNS 快照，仅作辅助匹配；域名规则优先。
+# 美国信用卡发卡机构、卡组织与权益管理规则集
+# 涵盖四大卡组织、主流发卡银行、商场联名卡后台、虚拟卡及积分旅行兑换门户
+# 格式：Surge RULE-SET（共 75 条精准确认域名规则，零公共 CDN 脏 IP 掺杂）
 
-DOMAIN-SUFFIX,americanexpress.co.uk
+# --- 信用卡网络、独立发卡商与积分权益门户 (37) ---
+DOMAIN-SUFFIX,aexp-static.com
+DOMAIN-SUFFIX,aexp.com
 DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,amex.com
+DOMAIN-SUFFIX,amextravel.com
+DOMAIN-SUFFIX,bilt.com
+DOMAIN-SUFFIX,biltrewards.com
+DOMAIN-SUFFIX,breadfinancial.com
+DOMAIN-SUFFIX,card.apple.com
+DOMAIN-SUFFIX,cardless.com
+DOMAIN-SUFFIX,carecredit.com
+DOMAIN-SUFFIX,comenity.com
+DOMAIN-SUFFIX,comenity.net
+DOMAIN-SUFFIX,cred.ai
+DOMAIN-SUFFIX,creditonebank.com
+DOMAIN-SUFFIX,cxloyalty.com
+DOMAIN-SUFFIX,deserve.com
+DOMAIN-SUFFIX,discover.com
+DOMAIN-SUFFIX,discovernetwork.com
+DOMAIN-SUFFIX,elanfinancialservices.com
+DOMAIN-SUFFIX,fidelityrewards.com
+DOMAIN-SUFFIX,firstpremier.com
+DOMAIN-SUFFIX,imprint.co
+DOMAIN-SUFFIX,joinfizz.com
+DOMAIN-SUFFIX,mastercard.com
+DOMAIN-SUFFIX,mastercard.us
+DOMAIN-SUFFIX,merrickbank.com
+DOMAIN-SUFFIX,missionlane.com
+DOMAIN-SUFFIX,myaccountaccess.com
+DOMAIN-SUFFIX,mypremiercreditcard.com
+DOMAIN-SUFFIX,mysynchrony.com
+DOMAIN-SUFFIX,petalcard.com
+DOMAIN-SUFFIX,priceless.com
+DOMAIN-SUFFIX,privacy.com
+DOMAIN-SUFFIX,thankyou.com
+DOMAIN-SUFFIX,tomocredit.com
+DOMAIN-SUFFIX,visa.com
+
+# --- 主流信用卡发卡银行与网银入口 (32) ---
+DOMAIN-SUFFIX,bac-assets.com
 DOMAIN-SUFFIX,bankofamerica.com
 DOMAIN-SUFFIX,barclaycardus.com
 DOMAIN-SUFFIX,barclaysus.com
-DOMAIN-SUFFIX,breadfinancial.com
+DOMAIN-SUFFIX,bofa.com
+DOMAIN-SUFFIX,brex.com
 DOMAIN-SUFFIX,capitalone.com
+DOMAIN-SUFFIX,capitalone.io
 DOMAIN-SUFFIX,capitalone360.com
 DOMAIN-SUFFIX,chase.com
+DOMAIN-SUFFIX,chasecdn.com
 DOMAIN-SUFFIX,citi.com
+DOMAIN-SUFFIX,citibank.com
+DOMAIN-SUFFIX,citibankonline.com
 DOMAIN-SUFFIX,citicards.com
-DOMAIN-SUFFIX,comenity.net
-DOMAIN-SUFFIX,discover.com
+DOMAIN-SUFFIX,citiretailservices.com
 DOMAIN-SUFFIX,goldmansachs.com
+DOMAIN-SUFFIX,jpmchase.com
 DOMAIN-SUFFIX,navyfederal.org
+DOMAIN-SUFFIX,penfed.org
+DOMAIN-SUFFIX,pnc.com
+DOMAIN-SUFFIX,ramp.com
+DOMAIN-SUFFIX,sofi.com
 DOMAIN-SUFFIX,synchrony.com
+DOMAIN-SUFFIX,synchronybank.com
+DOMAIN-SUFFIX,td.com
+DOMAIN-SUFFIX,tdbank.com
+DOMAIN-SUFFIX,truist.com
 DOMAIN-SUFFIX,usaa.com
 DOMAIN-SUFFIX,usbank.com
 DOMAIN-SUFFIX,wellsfargo.com
+DOMAIN-SUFFIX,wfcdn.com
 
+# --- 信用卡申请征信与反欺诈核验 (6) ---
+DOMAIN-SUFFIX,equifax.com
+DOMAIN-SUFFIX,experian.com
+DOMAIN-SUFFIX,iovation.com
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,socure.com
+DOMAIN-SUFFIX,transunion.com

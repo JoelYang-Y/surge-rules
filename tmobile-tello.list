@@ -1,6 +1,6 @@
-# T-Mobile / Tello 与美国移动运营商
-# Surge RULE-SET；将策略写在主配置的 RULE-SET 行中。
-# IP-CIDR 为当前 DNS 快照，仅作辅助匹配；域名规则优先。
+# T-Mobile / Tello 与美国主流移动通信运营商规则集
+# 涵盖美国三大运营商及主流 MVNO 官网与账户管理门户
+# 格式：Surge RULE-SET（共 32 条精准确认域名规则，零公共 CDN 脏 IP 掺杂）
 
 DOMAIN-SUFFIX,att.com
 DOMAIN-SUFFIX,attwireless.com
@@ -11,9 +11,11 @@ DOMAIN-SUFFIX,cricketwireless.com
 DOMAIN-SUFFIX,fi.google.com
 DOMAIN-SUFFIX,googlefi.google.com
 DOMAIN-SUFFIX,h2owireless.com
+DOMAIN-SUFFIX,heliummobile.com
 DOMAIN-SUFFIX,metrobyt-mobile.com
 DOMAIN-SUFFIX,metropcs.com
 DOMAIN-SUFFIX,mintmobile.com
+DOMAIN-SUFFIX,myfamilymobile.com
 DOMAIN-SUFFIX,redpocket.com
 DOMAIN-SUFFIX,simplemobile.com
 DOMAIN-SUFFIX,spectrum.com
@@ -27,12 +29,8 @@ DOMAIN-SUFFIX,totalwireless.com
 DOMAIN-SUFFIX,tracfone.com
 DOMAIN-SUFFIX,ultramobile.com
 DOMAIN-SUFFIX,uscellular.com
+DOMAIN-SUFFIX,usmobile.com
 DOMAIN-SUFFIX,verizon.com
 DOMAIN-SUFFIX,verizonwireless.com
 DOMAIN-SUFFIX,visible.com
-DOMAIN-SUFFIX,walmart.com
 DOMAIN-SUFFIX,xfinitymobile.com
-
-IP-CIDR,104.20.36.195/32,no-resolve
-IP-CIDR,172.66.152.1/32,no-resolve
-IP-CIDR,23.205.249.201/32,no-resolve
